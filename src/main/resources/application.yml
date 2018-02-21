@@ -16,8 +16,8 @@ spring:
   jpa:
     hibernate:
       ddl-auto: validate
-    show-sql: true
-    generate-ddl: true
+    show-sql: false
+    generate-ddl: false
 eureka:
   instance:
     leaseRenewalIntervalInSeconds: 1
